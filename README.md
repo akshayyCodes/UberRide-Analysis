@@ -20,7 +20,7 @@ The interactive Power BI dashboard provides a comprehensive overview of Uber rid
 ### Dashboard Screenshot
 
 <p align="center">
-  <img src="images/dashboard.png" alt="Uber Ride Analytics Dashboard" width="100%">
+  <img src="[images/dashboard.png](https://github.com/akshayyCodes/UberRide-Analysis/blob/main/Screenshot%202026-07-31%20154730.png)" alt="Uber Ride Analytics Dashboard" width="100%">
 </p>
 
 > **Note:** Save the dashboard image inside an **images** folder in your repository and name it **dashboard.png**.
